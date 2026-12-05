@@ -1,4 +1,4 @@
-# Craft Kernel 0.2 (Craft Release 2)
+# Craft Kernel 0.3 (Craft Release 3)
 
 - note this README was written with ai because Craft drained me xx - bitetheapple
 
@@ -108,8 +108,4 @@ AI was used in the following:
 
 - commenting - im lazy
 - README writing - im also lazy
-
-## Craft Achievements
-
-- @macbookneohype - ran CraftOS on an ARM Chromebook (ChromeOS).
 
